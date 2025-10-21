@@ -1,5 +1,5 @@
 import { useState } from 'react'
-
+import bmiImage from './assets/table.avif';
 import './App.css'
 
 
@@ -97,6 +97,13 @@ function App() {
           <h2 className='font-bold text-xl'>Your BMI: {bmi}</h2>
         </div>
       )}
+
+      <br></br>
+      <br></br>
+      <div className='flex flex-col items-center justify-center'>
+        <hi className='text-white bg-orange-600 text-2xl  w-full flex justify-center items-center'>BMI Calculation Chart</hi>
+        <img src={bmiImage} alt="" />
+      </div>
         
       </section>
     </>
